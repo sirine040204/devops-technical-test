@@ -1,0 +1,20 @@
+#environment variables and secrets
+.env
+
+#database backups
+backups/
+
+#python cache files
+__pycache__/
+*.pyc
+
+#virtual environments
+venv/
+.venv/
+
+#git
+.git/
+
+#operating system files
+.DS_Store
+Thumbs.db
