@@ -29,7 +29,6 @@ Before starting the application, create a `.env` file at the project root.
 
 Copy the example configuration:
 
-```bash
 cp .env.example .env
 
 Configure the following variables:
